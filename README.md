@@ -15,12 +15,6 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 
 ## More projects
 
-**Browser automation**
-
-- 🧬 [cdpify](https://github.com/mathisarends/cdpify): Typed Python CDP client generated from the protocol specification.
-- 🌐 [browsertunnel](https://github.com/mathisarends/browsertunnel): Mirror and control a real Chromium tab through a web page.
-- 🪐 [browserplane](https://github.com/mathisarends/browserplane): Lease and remotely control Chromium sessions through a web UI.
-
 **Voice & audio**
 
 - 🎤 [vocalbin](https://github.com/mathisarends/vocalbin): Typed async adapters for speech recognition, synthesis, and transcription.
@@ -43,6 +37,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 
 **APIs & integrations**
 
+- 🧬 [cdpify](https://github.com/mathisarends/cdpify): Typed Python CDP client generated from the protocol specification.
 - 🐍 [httpxgen](https://github.com/mathisarends/httpxgen): Generate typed async Python HTTPX clients from OpenAPI.
 - 📝 [notionary](https://github.com/mathisarends/notionary): Turn Markdown into Notion pages through Python.
 - 🖼️ [unsplash-wrapper](https://github.com/mathisarends/unsplash-wrapper): A simpler interface to the Unsplash API.
