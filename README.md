@@ -6,45 +6,44 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/mathisarends?tab=repositories&language=typescript)
 [![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/mathisarends?tab=repositories&language=go)
 
-## Selected projects
+## Projects
 
-- 🏛️ [**fastapi-canon**](https://github.com/mathisarends/fastapi_canon): Feature composition, Dishka dependency injection, and typed HTTP contracts, with optional SSE, WebSocket, and WebRTC integrations and statically generated Python and TypeScript clients.
-- 🕯️ [**lit-canon**](https://github.com/mathisarends/lit-canon): Statically generated API clients, TanStack Query integration, and application composition for Lit.
-- 🪢 [**harnessed**](https://github.com/mathisarends/harnessed): A Python agent runtime and SDK inspired by [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), with a Pythonic API, composable plugins, tool policies, and persistent session logs.
-- ⚒️ [**smelt**](https://github.com/mathisarends/smelt): Architecture checks for Python projects, built for reviewing what coding agents change.
+### Voice & agents
 
-## More projects
-
-**Voice & audio**
-
+- 🎙️ [Cara](https://github.com/mathisarends/cara) is a voice assistant built on Harnessed. You can interrupt a spoken reply and continue the conversation hands-free.
+- 🪢 [harnessed](https://github.com/mathisarends/harnessed): A Python agent runtime and SDK inspired by [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), with a Pythonic API, composable plugins, tool policies, and persistent session logs.
 - 🎤 [vocalbin](https://github.com/mathisarends/vocalbin): Typed async adapters for speech recognition, synthesis, and transcription.
 - 👂 [wakewordkit](https://github.com/mathisarends/wakewordkit): Wake word detection with pluggable audio input.
-- 🎙️ [snipcast](https://github.com/mathisarends/snipcast): Browse your Snipd queue, favorites, and followed podcasts in the Sonos app and resume episodes where you left off.
 
-**CLI tools**
+### Developer tools & APIs
 
-- 🎧 [spoti](https://github.com/mathisarends/spoti): Spotify from the terminal, with JSON output for agents.
-- 🎶 [omarchy-spotify](https://github.com/mathisarends/omarchy-spotify): A distraction-free, keyboard-driven Spotify remote in the Omarchy bar.
-- 🍅 [pomod](https://github.com/mathisarends/pomod): A Pomodoro daemon for your terminal, desktop bar, and agents.
-- ⌚ [fitbitctl](https://github.com/mathisarends/fitbitctl): A Go CLI for Fitbit and Pixel Watch health data.
-- 💡 [huego](https://github.com/mathisarends/huego): Control Philips Hue bridges locally from the terminal.
-
-**Smart home**
-
-- 💡 [hueify](https://github.com/mathisarends/hueify): Typed async Python client for Philips Hue lights, rooms, and scenes.
-- 🔊 [sonosify](https://github.com/mathisarends/sonosify): Python control for Sonos playback, queues, groups, and events.
-- 🌅 [huerise](https://github.com/mathisarends/huerise): A Philips Hue sunrise alarm with audio and a CLI.
-- 🎛️ [omarchy-hue](https://github.com/mathisarends/omarchy-hue): Keyboard-driven Philips Hue controls in the Omarchy bar.
-
-**APIs & integrations**
-
-- 🧬 [cdpify](https://github.com/mathisarends/cdpify): Typed Python CDP client generated from the protocol specification.
+- 🏛️ [fastapi-canon](https://github.com/mathisarends/fastapi_canon): Feature composition, Dishka dependency injection, and typed HTTP contracts, with optional SSE, WebSocket, and WebRTC integrations and statically generated Python and TypeScript clients.
+- 🕯️ [lit-canon](https://github.com/mathisarends/lit-canon): Statically generated API clients, TanStack Query integration, and application composition for Lit.
 - 🐍 [httpxgen](https://github.com/mathisarends/httpxgen): Generate typed async Python HTTPX clients from OpenAPI.
+- ⚒️ [smelt](https://github.com/mathisarends/smelt): Architecture checks for Python projects, built for reviewing what coding agents change.
+- 🧬 [cdpify](https://github.com/mathisarends/cdpify): Typed Python CDP client generated from the protocol specification.
 - 📝 [notionary](https://github.com/mathisarends/notionary): Turn Markdown into Notion pages through Python.
 - 🖼️ [unsplash-wrapper](https://github.com/mathisarends/unsplash-wrapper): A simpler interface to the Unsplash API.
 
-**Music**
+### Music & podcasts
 
+- 🎧 [spoti](https://github.com/mathisarends/spoti): Spotify from the terminal, with JSON output for agents.
+- 🎶 [omarchy-spotify](https://github.com/mathisarends/omarchy-spotify): A distraction-free, keyboard-driven Spotify remote in the Omarchy bar.
 - 🎵 [spotifyify](https://github.com/mathisarends/spotifyify): A typed async Spotify client for Python.
+- 🎙️ [snipcast](https://github.com/mathisarends/snipcast): Browse your Snipd queue, favorites, and followed podcasts in the Sonos app and resume episodes where you left off.
+- 🔊 [sonosify](https://github.com/mathisarends/sonosify): Python control for Sonos playback, queues, groups, and events.
+
+### Smart home
+
+- 🌗 [circadia](https://github.com/mathisarends/circadia): Presence-aware, time-of-day lighting for Philips Hue and Zigbee2MQTT.
+- 🌅 [huerise](https://github.com/mathisarends/huerise): A Philips Hue sunrise alarm with audio and a CLI.
+- 💡 [huego](https://github.com/mathisarends/huego): Control Philips Hue bridges locally from the terminal.
+- 🎛️ [omarchy-hue](https://github.com/mathisarends/omarchy-hue): Keyboard-driven Philips Hue controls in the Omarchy bar.
+- 💡 [hueify](https://github.com/mathisarends/hueify): Typed async Python client for Philips Hue lights, rooms, and scenes.
+
+### Productivity & health
+
+- 🍅 [pomod](https://github.com/mathisarends/pomod): A Pomodoro daemon for your terminal, desktop bar, and agents.
+- ⌚ [fitbitctl](https://github.com/mathisarends/fitbitctl): A Go CLI for Fitbit and Pixel Watch health data.
 
 [Browse all repositories →](https://github.com/mathisarends?tab=repositories)
