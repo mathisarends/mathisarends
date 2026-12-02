@@ -19,6 +19,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 
 - 🎤 [vocalbin](https://github.com/mathisarends/vocalbin): Typed async adapters for speech recognition, synthesis, and transcription.
 - 👂 [wakewordkit](https://github.com/mathisarends/wakewordkit): Wake word detection with pluggable audio input.
+- 🎙️ [snipcast](https://github.com/mathisarends/snipcast): Browse your Snipd queue, favorites, and followed podcasts in the Sonos app and resume episodes where you left off.
 
 **CLI tools**
 
