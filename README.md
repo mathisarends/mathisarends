@@ -41,6 +41,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 - 💡 [huego](https://github.com/mathisarends/huego): Control Philips Hue bridges locally from the terminal.
 - 🎛️ [omarchy-hue](https://github.com/mathisarends/omarchy-hue): Keyboard-driven Philips Hue controls in the Omarchy bar.
 - 💡 [hueify](https://github.com/mathisarends/hueify): Typed async Python client for Philips Hue lights, rooms, and scenes.
+- 🐝 [z2mify](https://github.com/mathisarends/z2mify): Typed async Python client for Zigbee2MQTT, with discovery, state, events, and commands modeled by device capability.
 - 🌡️ [climago](https://github.com/mathisarends/climago): Temperature and humidity per room from your Zigbee sensors, for you and your AI agents.
 
 ### Productivity & health
