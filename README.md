@@ -12,6 +12,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 
 - 🎙️ [Cara](https://github.com/mathisarends/cara) is a voice assistant built on Harnessed. You can interrupt a spoken reply and continue the conversation hands-free.
 - 🪢 [harnessed](https://github.com/mathisarends/harnessed): A Python agent runtime and SDK inspired by [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), with a Pythonic API, composable plugins, tool policies, and persistent session logs.
+- 🔍 [scrubline](https://github.com/mathisarends/scrubline): Review AI agent traces, flag findings on individual steps, and record a verdict for each run.
 - 🎤 [vocalbin](https://github.com/mathisarends/vocalbin): Typed async adapters for speech recognition, synthesis, and transcription.
 - 👂 [wakewordkit](https://github.com/mathisarends/wakewordkit): Wake word detection with pluggable audio input.
 
@@ -20,6 +21,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 - 🏛️ [fastapi-canon](https://github.com/mathisarends/fastapi_canon): Feature composition, Dishka dependency injection, and typed HTTP contracts, with optional SSE, WebSocket, and WebRTC integrations and statically generated Python and TypeScript clients.
 - 🕯️ [lit-canon](https://github.com/mathisarends/lit-canon): Statically generated API clients, TanStack Query integration, and application composition for Lit.
 - 🐍 [httpxgen](https://github.com/mathisarends/httpxgen): Generate typed async Python HTTPX clients from OpenAPI.
+- 🧮 [tokenary](https://github.com/mathisarends/tokenary): Estimate LLM API costs in Python using LiteLLM pricing data, with bundled prices for offline use.
 - ⚒️ [smelt](https://github.com/mathisarends/smelt): Architecture checks for Python projects, built for reviewing what coding agents change.
 - 🧬 [cdpify](https://github.com/mathisarends/cdpify): Typed Python CDP client generated from the protocol specification.
 - 📝 [notionary](https://github.com/mathisarends/notionary): Turn Markdown into Notion pages through Python.
