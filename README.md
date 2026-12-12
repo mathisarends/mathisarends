@@ -24,6 +24,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 - ⚒️ [smelt](https://github.com/mathisarends/smelt): Architecture checks for Python projects, built for reviewing what coding agents change.
 - 🧬 [cdpify](https://github.com/mathisarends/cdpify): Typed Python CDP client generated from the protocol specification.
 - 📝 [notionary](https://github.com/mathisarends/notionary): Turn Markdown into Notion pages through Python.
+- 📋 [atlassify](https://github.com/mathisarends/atlassify): Typed async Python clients for Jira and Confluence Cloud, with a builder for Atlassian Document Format.
 - 🖼️ [unsplash-wrapper](https://github.com/mathisarends/unsplash-wrapper): A simpler interface to the Unsplash API.
 
 ### Music & podcasts
