@@ -40,6 +40,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 
 - 🌗 [circadia](https://github.com/mathisarends/circadia): Presence-aware, time-of-day lighting for Philips Hue and Zigbee2MQTT.
 - 🌅 [huerise](https://github.com/mathisarends/huerise): A Philips Hue sunrise alarm with audio and a CLI.
+- 🪩 [hue-beatsync](https://github.com/mathisarends/hue-beatsync): Philips Hue lights that dance to live audio, with beat tracking and low-latency entertainment streaming.
 - 💡 [huego](https://github.com/mathisarends/huego): Control Philips Hue bridges locally from the terminal.
 - 🎛️ [omarchy-hue](https://github.com/mathisarends/omarchy-hue): Keyboard-driven Philips Hue controls in the Omarchy bar.
 - 💡 [hueify](https://github.com/mathisarends/hueify): Typed async Python client for Philips Hue lights, rooms, and scenes.
