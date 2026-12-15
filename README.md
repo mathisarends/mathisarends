@@ -22,6 +22,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 - 🕯️ [lit-canon](https://github.com/mathisarends/lit-canon): Statically generated API clients, TanStack Query integration, and application composition for Lit.
 - 🐍 [httpxgen](https://github.com/mathisarends/httpxgen): Generate typed async Python HTTPX clients from OpenAPI.
 - 🧮 [tokenary](https://github.com/mathisarends/tokenary): Estimate LLM API costs in Python using LiteLLM pricing data, with bundled prices for offline use.
+- 🔍 [websearch-keyless-provider-ring](https://github.com/mathisarends/websearch-keyless-provider-ring): Keyless web search that fails over between providers, each behind a circuit breaker. An architecture reference in Python.
 - ⚒️ [smelt](https://github.com/mathisarends/smelt): Architecture checks for Python projects, built for reviewing what coding agents change.
 - 🧬 [cdpify](https://github.com/mathisarends/cdpify): Typed Python CDP client generated from the protocol specification.
 - 📝 [notionary](https://github.com/mathisarends/notionary): Turn Markdown into Notion pages through Python.
