@@ -18,9 +18,9 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 ### Voice & agents
 
 - 🎙️ [Cara](https://github.com/mathisarends/cara) is a voice assistant built on Harnessed. You can interrupt a spoken reply and continue the conversation hands-free.
-- 🪽 [hermes-gateway-client](https://github.com/mathisarends/hermes-gateway-client): Unofficial typed async Python client for the [Hermes Agent](https://github.com/NousResearch/hermes-agent) gateway, with streamed turns, approvals, and a generator for your Hermes release.
 - 🎤 [vocalbin](https://github.com/mathisarends/vocalbin): Typed async adapters for speech recognition, synthesis, and transcription.
 - 👂 [wakewordkit](https://github.com/mathisarends/wakewordkit): Wake word detection with pluggable audio input.
+- 🪽 [hermes-gateway-client](https://github.com/mathisarends/hermes-gateway-client): Unofficial typed async Python client for the [Hermes Agent](https://github.com/NousResearch/hermes-agent) gateway, with streamed turns, approvals, and a generator for your Hermes release.
 
 ### Developer tools & APIs
 
