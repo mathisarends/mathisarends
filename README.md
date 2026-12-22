@@ -30,6 +30,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 - 🔍 [websearch-keyless-provider-ring](https://github.com/mathisarends/websearch-keyless-provider-ring): Keyless web search that fails over between providers, each behind a circuit breaker. An architecture reference in Python.
 - 📝 [notionary](https://github.com/mathisarends/notionary): Turn Markdown into Notion pages through Python.
 - 📋 [atlassify](https://github.com/mathisarends/atlassify): Typed async Python clients for Jira and Confluence Cloud, with a builder for Atlassian Document Format.
+- 🏷️ [logoify](https://github.com/mathisarends/logoify): Domain in, logo out. Finds a company's icon on its website and returns a clean PNG or SVG, in async Python without an API key.
 - 🖼️ [unsplash-wrapper](https://github.com/mathisarends/unsplash-wrapper): A simpler interface to the Unsplash API.
 
 ### Music & podcasts
