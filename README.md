@@ -30,8 +30,6 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 
 - 🎧 [spoti](https://github.com/mathisarends/spoti): Spotify from the terminal, with JSON output for agents.
 - 🎶 [omarchy-spotify](https://github.com/mathisarends/omarchy-spotify): A distraction-free, keyboard-driven Spotify remote in the Omarchy bar.
-- 🎵 [spotifyify](https://github.com/mathisarends/spotifyify): A typed async Spotify client for Python.
-- 🎙️ [snipcast](https://github.com/mathisarends/snipcast): Browse your Snipd queue, favorites, and followed podcasts in the Sonos app and resume episodes where you left off.
 - 🔊 [sonosify](https://github.com/mathisarends/sonosify): Python control for Sonos playback, queues, groups, and events.
 
 ### Smart home
