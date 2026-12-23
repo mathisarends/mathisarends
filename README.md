@@ -27,12 +27,7 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 - 🕯️ [lit-canon](https://github.com/mathisarends/lit-canon): Statically generated API clients, TanStack Query integration, and application composition for Lit.
 - 🐍 [httpxgen](https://github.com/mathisarends/httpxgen): Generate typed async Python HTTPX clients from OpenAPI.
 - 🧮 [tokenary](https://github.com/mathisarends/tokenary): Estimate LLM API costs in Python using LiteLLM pricing data, with bundled prices for offline use.
-- 🔍 [websearch-keyless-provider-ring](https://github.com/mathisarends/websearch-keyless-provider-ring): Keyless web search that fails over between providers, each behind a circuit breaker. An architecture reference in Python.
-- 📝 [notionary](https://github.com/mathisarends/notionary): Turn Markdown into Notion pages through Python.
-- 📋 [atlassify](https://github.com/mathisarends/atlassify): Typed async Python clients for Jira and Confluence Cloud, with a builder for Atlassian Document Format.
 - 🏷️ [logoify](https://github.com/mathisarends/logoify): Domain in, logo out. Finds a company's icon on its website and returns a clean PNG or SVG, in async Python without an API key.
-- 🔗 [urlcheck](https://github.com/mathisarends/urlcheck): URL in, verdict out. Tells you before an agent starts whether it reaches a page, and recognizes logins, bot protection, and redirects elsewhere. Async Python over plain HTTP, no browser.
-- 🖼️ [unsplash-wrapper](https://github.com/mathisarends/unsplash-wrapper): A simpler interface to the Unsplash API.
 
 ### Music & podcasts
 
