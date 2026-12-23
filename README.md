@@ -20,12 +20,9 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 - 🎙️ [Cara](https://github.com/mathisarends/cara) is a voice assistant built on Harnessed. You can interrupt a spoken reply and continue the conversation hands-free.
 - 🎤 [vocalbin](https://github.com/mathisarends/vocalbin): Typed async adapters for speech recognition, synthesis, and transcription.
 - 👂 [wakewordkit](https://github.com/mathisarends/wakewordkit): Wake word detection with pluggable audio input.
-- 🪽 [hermes-gateway-client](https://github.com/mathisarends/hermes-gateway-client): Unofficial typed async Python client for the [Hermes Agent](https://github.com/NousResearch/hermes-agent) gateway, with streamed turns, approvals, and a generator for your Hermes release.
 
 ### Developer tools & APIs
 
-- 🕯️ [lit-canon](https://github.com/mathisarends/lit-canon): Statically generated API clients, TanStack Query integration, and application composition for Lit.
-- 🐍 [httpxgen](https://github.com/mathisarends/httpxgen): Generate typed async Python HTTPX clients from OpenAPI.
 - 🧮 [tokenary](https://github.com/mathisarends/tokenary): Estimate LLM API costs in Python using LiteLLM pricing data, with bundled prices for offline use.
 - 🏷️ [logoify](https://github.com/mathisarends/logoify): Domain in, logo out. Finds a company's icon on its website and returns a clean PNG or SVG, in async Python without an API key.
 
