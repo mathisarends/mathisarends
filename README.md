@@ -41,9 +41,4 @@ Münster, Germany · M.Sc. Information Systems @ FH Münster
 - 💡 [hueify](https://github.com/mathisarends/hueify): Typed async Python client for Philips Hue lights, rooms, and scenes.
 - 🌡️ [climago](https://github.com/mathisarends/climago): Temperature and humidity per room from your Zigbee sensors, for you and your AI agents.
 
-### Productivity & health
-
-- 🍅 [pomod](https://github.com/mathisarends/pomod): A Pomodoro daemon for your terminal, desktop bar, and agents.
-- ⌚ [fitbitctl](https://github.com/mathisarends/fitbitctl): A Go CLI for Fitbit and Pixel Watch health data.
-
 [Browse all repositories →](https://github.com/mathisarends?tab=repositories)
